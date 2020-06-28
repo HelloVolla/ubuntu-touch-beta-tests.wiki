@@ -10,15 +10,15 @@
 | Voice           | Done          |                  |
 | Data            | Done          |                  |
 | WLAN Connect | Done          |                  |
-| Wlan-hotspot  |                |                                |
+| Wi-Fi hotspot  |                |                                |
 | GPS             | In Progress  | Missing A-GPS               |
-| Camera Foto   | Beta          | Live image partly covered |
+| Camera Photo   | Beta          | Live image partly covered |
 | Fingerprint     | Done          |                                |
 | Ambient Light Sensor | Done |  |
 | Proximity Sensor      | Done |  |
 | Accelerometer         | Done |  |
-| Gyro                    | Done |  |
-| Magnetometer          | Done |  |
+| Gyro                    |  |  |
+| Magnetometer          |  |  |
 | Keys: Volume up/down | Done |  |
 | Keys: Power | Done |  |
 | Vibration |  |  |
