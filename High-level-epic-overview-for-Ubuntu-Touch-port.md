@@ -7,12 +7,14 @@
 | NFC             |                |                  |
 | Bluetooth      | Done          |                  |
 | SMS            | Done          |                  |
+| MMS            | Done          |                  |
 | Voice           | Done          |                  |
-| Data            | Done          |                  |
+| Data            | Beta | Needs automatic ATM settings |
 | WLAN Connect | Done          |                  |
 | Wi-Fi hotspot  |                |                                |
-| GPS             | In Progress  | Missing A-GPS               |
-| Camera Photo   | Beta          | Live image partly covered |
+| GPS             | Beta  | A-GPS Workaround |
+| Camera Photo   | Beta          | Live image partly cropped |
+| Camera Video   | In Progress          |  |
 | Fingerprint     | Done          |                                |
 | Ambient Light Sensor | Done |  |
 | Proximity Sensor      | Done |  |
