@@ -10,11 +10,11 @@
 | MMS                  | Done            | Needs testing                                | 
 | Voice                | Done            | Known issue: Mic works only after first call |
 | Data                 | Done            |                                              |
-| WLAN Connect         | Beta            |  Switch on issue, 5GHz                       | 
+| WLAN Connect         | Done            | 5GHz needs to be tested                      | 
 | WLAN Hotspot         | **To be done**  |                                              | 
 | GPS                  | Beta            | AGPS workaround                              |
 | Camera Photo         | Beta            | Known issue: Live image cropped              |
-| Camera Video         | **In Progress** |                                              |
+| Camera Video         | **In Progress** | Video playback works, recording in progress  |
 | Fingerprint          | Done            |                                              |
 | Ambient Light Sensor | Done            | Known issue: Missing automatic brightness    |
 | Proximity Sensor     | Done            |                                              |
