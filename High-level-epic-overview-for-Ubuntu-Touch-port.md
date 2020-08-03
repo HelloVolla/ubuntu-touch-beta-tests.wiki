@@ -5,7 +5,7 @@
 | LED                  |                 | No LED available on device                   | 
 | Audio                | Done            |                                              |
 | NFC                  |                 | No existing app yet                          |
-| Bluetooth            | **In progress** | Known issue: Bluetooth can't be turned off   |
+| Bluetooth            | Done            | Known issue: No hands free call in car       |
 | SMS                  | Done            |                                              |
 | MMS                  | Done            | Needs testing                                | 
 | Voice                | Done            | Known issue: Mic works only after first call |
