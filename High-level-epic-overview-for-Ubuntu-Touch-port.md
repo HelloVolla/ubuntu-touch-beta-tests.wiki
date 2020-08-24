@@ -7,14 +7,14 @@
 | NFC                  |                 | No existing app yet                          |
 | Bluetooth            | Done            | Known issue: No hands free call in car       |
 | SMS                  | Done            |                                              |
-| MMS                  | Done            | Needs testing                                | 
+| MMS                  | **To be done**  | Needs implementation                         | 
 | Voice                | Done            | Known issue: Mic works only after first call |
 | Data                 | Done            |                                              |
 | WLAN Connect         | Done            | 5GHz needs to be tested                      | 
-| WLAN Hotspot         | **To be done**  |                                              | 
+| WLAN Hotspot         | Done            | Needs system update                          | 
 | GPS                  | Beta            | AGPS workaround                              |
-| Camera Photo         | Beta            | Known issue: Live image cropped              |
-| Camera Video         | **In Progress** | Video playback works, recording in progress  |
+| Camera Photo         | Beta            | Known issue: Zooming                         |
+| Camera Video         | Done            |                                              |
 | Fingerprint          | Done            |                                              |
 | Ambient Light Sensor | Done            | Known issue: Missing automatic brightness    |
 | Proximity Sensor     | Done            |                                              |
@@ -25,7 +25,7 @@
 | Keys: Power          | Done            |                                              |
 | Vibration            | Done            |                                              | 
 | Haptics              | To be done      |                                              |
-| Power Management     | **To be done**  |                                              |
+| Power Management     | In progress     |                                              |
 | RTC Alarms           | **To be done**  |                                              |
 | USB Networking       | Done            |                                              |
 | Charging             | Done            |                                              |
