@@ -26,7 +26,7 @@
 | Vibration            | Done            |                                              | 
 | Haptics              | To be done      |                                              |
 | Power Management     | In progress     |                                              |
-| RTC Alarms           | **To be done**  | Focus in alarm in sleep mode                 |
+| RTC Alarms           | Done            | Only for the device in sleep mode            |
 | USB Networking       | Done            |                                              |
 | Charging             | Done            |                                              |
 | FM Radio             |                 | No existing app yet                          |
