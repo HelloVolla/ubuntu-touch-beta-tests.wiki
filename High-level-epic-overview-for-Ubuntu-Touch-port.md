@@ -7,7 +7,7 @@
 | NFC                  |                 | No existing app yet                          |
 | Bluetooth            | Done            | Known issue: No hands free call in car       |
 | SMS                  | Done            |                                              |
-| MMS                  | **To be done**  | Needs implementation                         | 
+| MMS                  | **In Progress** | Needs implementation                         | 
 | Voice                | Done            | Known issue: Mic works only after first call |
 | Data                 | Done            |                                              |
 | WLAN Connect         | Done            | 5GHz needs to be tested                      | 
@@ -17,7 +17,7 @@
 | Camera Video         | Done            |                                              |
 | Fingerprint          | Done            |                                              |
 | Ambient Light Sensor | Done            | Known issue: Missing automatic brightness    |
-| Proximity Sensor     | In Progress     |                                              |
+| Proximity Sensor     | Done            |                                              |
 | Accelerometer        | Done            |                                              |
 | Gyro                 | To be done      |                                              |
 | Magnetometer         | To be done      |                                              | 
