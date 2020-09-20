@@ -5,7 +5,7 @@
 | LED                  |                 | No LED available on device                   | 
 | Audio                | Done            |                                              |
 | NFC                  |                 | No existing app yet                          |
-| Bluetooth            | Done            | Known issue: No hands free call in car       |
+| Bluetooth            | Done            | Fix for audio in and out for calls needed    |
 | SMS                  | Done            |                                              |
 | MMS                  | **In Progress** | Needs implementation                         | 
 | Voice                | Done            | Known issue: Mic works only after first call |
