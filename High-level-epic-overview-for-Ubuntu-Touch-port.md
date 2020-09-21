@@ -5,12 +5,12 @@
 | LED                  |                 | No LED available on device                   | 
 | Audio                | Done            |                                              |
 | NFC                  |                 | No existing app yet                          |
-| Bluetooth            | Done            | Fix for audio in and out for calls needed    |
+| Bluetooth            | Done            | Fix for in-call audio needed                 |
 | SMS                  | Done            |                                              |
 | MMS                  | **In Progress** | Needs implementation                         | 
-| Voice                | Done            | Known issue: Mic works only after first call |
+| Voice                | Done            |                                              |
 | Data                 | Done            |                                              |
-| WLAN Connect         | Done            | 5GHz needs to be tested                      | 
+| WLAN Connect         | Done            |                                              | 
 | WLAN Hotspot         | Done            |                                              | 
 | GPS                  | Beta            | A-GPS workaround                             |
 | Camera Photo         | Beta            | Known issue: Zooming                         |
@@ -27,7 +27,8 @@
 | Haptics              | To be done      |                                              |
 | Power Management     | In progress     |                                              |
 | RTC Alarms           | Done            | Only for the device in sleep mode            |
-| USB Networking       | Done            |                                              |
+| USB Networking       |                 | Disabled in favor of MTP and ADB             |
+| MTP                  | Done            |                                              |
 | Charging             | Done            |                                              |
 | FM Radio             |                 | No existing app yet                          |
 | Anbox                | In Progress     | Installation possible                        |
