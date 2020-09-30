@@ -5,18 +5,18 @@
 | LED                  |                 | No LED available on device                   | 
 | Audio                | Done            |                                              |
 | NFC                  |                 | No existing app yet                          |
-| Bluetooth            | Done            | Fix for phone calls with Bluetooth headset needed |
+| Bluetooth            | Done            | To be done: Phone calls with Bluetooth headset |
 | SMS                  | Done            |                                              |
 | MMS                  | Done            | Needs testing                                | 
 | Voice                | Done            |                                              |
 | Data                 | Done            |                                              |
 | WLAN Connect         | Done            |                                              | 
 | WLAN Hotspot         | Done            |                                              | 
-| GPS                  | Done            | AGPS workaround                              |
-| Camera Photo         | Beta            | To be done: Zooming, rotation, white balance and brightness adjustment after manual focus |
+| GPS                  | Done            |                                              |
+| Camera Photo         | Beta            | To be done: Zoom, rotation, white balance and brightness adjustment after manual focus change |
 | Camera Video         | Done            |                                              |
 | Fingerprint          | Done            |                                              |
-| Ambient Light Sensor | Done            | Known issue: Missing automatic brightness    |
+| Ambient Light Sensor | Done            | Known issue: Automatic brightness toggle     |
 | Proximity Sensor     | Done            |                                              |
 | Accelerometer        | Done            |                                              |
 | Gyro                 | To be done      |                                              |
