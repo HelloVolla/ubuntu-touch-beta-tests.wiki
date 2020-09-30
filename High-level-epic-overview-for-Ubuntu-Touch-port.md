@@ -5,15 +5,15 @@
 | LED                  |                 | No LED available on device                   | 
 | Audio                | Done            |                                              |
 | NFC                  |                 | No existing app yet                          |
-| Bluetooth            | Done            | Fix for in-call audio needed                 |
+| Bluetooth            | Done            | Fix for phone calls with Bluetooth headset needed |
 | SMS                  | Done            |                                              |
-| MMS                  | **In Progress** | Needs implementation                         | 
+| MMS                  | Done            | Needs testing                                | 
 | Voice                | Done            |                                              |
 | Data                 | Done            |                                              |
 | WLAN Connect         | Done            |                                              | 
 | WLAN Hotspot         | Done            |                                              | 
-| GPS                  | Beta            | A-GPS workaround                             |
-| Camera Photo         | Beta            | Known issue: Zooming                         |
+| GPS                  | Done            | AGPS workaround                              |
+| Camera Photo         | Beta            | To be done: Zooming, rotation, white balance and brightness adjustment after manual focus |
 | Camera Video         | Done            |                                              |
 | Fingerprint          | Done            |                                              |
 | Ambient Light Sensor | Done            | Known issue: Missing automatic brightness    |
@@ -24,8 +24,8 @@
 | Keys: Volume up/down | Done            |                                              |
 | Keys: Power          | Done            |                                              |
 | Vibration            | Done            |                                              | 
-| Haptics              | To be done      |                                              |
-| Power Management     | In progress     |                                              |
+| Haptics              | Beta            |                                              |
+| Power Management     | Beta            |                                              |
 | RTC Alarms           | Done            | Only for the device in sleep mode            |
 | USB Networking       |                 | Disabled in favor of MTP and ADB             |
 | MTP                  | Done            |                                              |
