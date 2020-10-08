@@ -7,13 +7,13 @@
 | NFC                  |                 | No existing app yet                          |
 | Bluetooth            | Done            | To be done: Phone calls with Bluetooth headset |
 | SMS                  | Done            |                                              |
-| MMS                  | Done            | Needs testing                                | 
+| MMS                  | Done            |                                              | 
 | Voice                | Done            |                                              |
 | Data                 | Done            |                                              |
 | WLAN Connect         | Done            |                                              | 
 | WLAN Hotspot         | Done            |                                              | 
 | GPS                  | Done            |                                              |
-| Camera Photo         | Beta            | To be done: Zoom, rotation, white balance and brightness adjustment after manual focus change |
+| Camera Photo         | Beta            | To be done: Rotation, more responsive zoom   |
 | Camera Video         | Done            |                                              |
 | Fingerprint          | Done            |                                              |
 | Ambient Light Sensor | Done            | Known issue: Automatic brightness toggle     |
