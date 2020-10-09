@@ -13,7 +13,7 @@
 | WLAN Connect         | Done            |                                              | 
 | WLAN Hotspot         | Done            |                                              | 
 | GPS                  | Done            |                                              |
-| Camera Photo         | Beta            | To be done: Rotation, more responsive zoom   |
+| Camera Photo         | Beta            | To be done: More responsive zoom             |
 | Camera Video         | Done            |                                              |
 | Fingerprint          | Done            |                                              |
 | Ambient Light Sensor | Done            | Known issue: Automatic brightness toggle     |
