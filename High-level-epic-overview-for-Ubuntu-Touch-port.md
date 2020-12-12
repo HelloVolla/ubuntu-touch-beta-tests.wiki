@@ -5,7 +5,7 @@
 | LED                  |                 | No LED available on device                   | 
 | Audio                | Done            |                                              |
 | NFC                  |                 | No existing app yet                          |
-| Bluetooth            | Done            | To be done: Phone calls with Bluetooth headset |
+| Bluetooth            | Done            | Bluetooth 4 support fir headsets             |
 | SMS                  | Done            |                                              |
 | MMS                  | Done            |                                              | 
 | Voice                | Done            |                                              |
@@ -13,10 +13,10 @@
 | WLAN Connect         | Done            |                                              | 
 | WLAN Hotspot         | Done            |                                              | 
 | GPS                  | Done            |                                              |
-| Camera Photo         | Beta            | To be done: More responsive zoom             |
+| Camera Photo         | Done            |                                              |
 | Camera Video         | Done            |                                              |
 | Fingerprint          | Done            |                                              |
-| Ambient Light Sensor | Done            | Known issue: Automatic brightness toggle     |
+| Ambient Light Sensor | Done            | No automatic brightness toggle yet           |
 | Proximity Sensor     | Done            |                                              |
 | Accelerometer        | Done            |                                              |
 | Gyro                 | To be done      |                                              |
