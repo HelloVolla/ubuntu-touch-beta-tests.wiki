@@ -19,7 +19,7 @@
 | Ambient Light Sensor | Done            | No automatic brightness toggle yet           |
 | Proximity Sensor     | Done            |                                              |
 | Accelerometer        | Done            |                                              |
-| Gyro                 | To be done      |                                              |
+| Gyro                 | Done            |                                              |
 | Magnetometer         | To be done      |                                              | 
 | Keys: Volume up/down | Done            |                                              |
 | Keys: Power          | Done            |                                              |
