@@ -4,7 +4,7 @@
 | Touch                | Done            |                                              |
 | LED                  |                 | No LED available on device                   | 
 | Audio                | Done            |                                              |
-| NFC                  |                 | No existing app yet                          |
+| NFC                  | Done            | No existing app yet                          |
 | Bluetooth            | Done            | Bluetooth 4 support fir headsets             |
 | SMS                  | Done            |                                              |
 | MMS                  | Done            |                                              | 
@@ -24,8 +24,8 @@
 | Keys: Volume up/down | Done            |                                              |
 | Keys: Power          | Done            |                                              |
 | Vibration            | Done            |                                              | 
-| Haptics              | Beta            |                                              |
-| Power Management     | Beta            |                                              |
+| Haptics              | Done            |                                              |
+| Power Management     | Done            |                                              |
 | RTC Alarms           | Done            | Only for the device in sleep mode            |
 | USB Networking       |                 | Disabled in favor of MTP and ADB             |
 | MTP                  | Done            |                                              |
