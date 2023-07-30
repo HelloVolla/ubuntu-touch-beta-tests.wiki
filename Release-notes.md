@@ -1,6 +1,24 @@
 # Ubuntu Touch Focal Fossa 20.04 LTS
 
-## OTA-1 (Public Beta)
+## OTA-2 (public beta)
+
+* Fix for playing videos in browser
+* Fix for providing a password protected hotspot 
+* Fixes for Volla Phone X23
+   * Fix for recording and playing videos
+   * Fix for reading and writing micro SD cards 
+   * Fix for support of ADB and MTP (file transfer from and to a PC or Mac) 
+   * Fix for full 48 MP camera resolution
+* Fixes for Volla Phone 22
+   * Fix of boot loop in charging mode
+
+### Known issues
+
+* In some cases you may need to reboot the device to get cellular network features.
+* Location services are only working outside with an initial delay because of missing AGPS (assisted GPS).
+* Charging mode is not working on Volla Phone X and X23.
+
+## OTA-1 (public beta)
 
 * Updated base system to Ubuntu Focal Fossa 20.04 LTS
 
