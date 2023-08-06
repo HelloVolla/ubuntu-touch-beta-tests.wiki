@@ -4,6 +4,7 @@
 
 * Fix for playing videos in browser
 * Fix for providing a password protected hotspot 
+* Fix for missing SIM PIN request
 * Fixes for Volla Phone X23
    * Fix for recording and playing videos
    * Fix for reading and writing micro SD cards 
