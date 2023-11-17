@@ -1,5 +1,11 @@
 # Ubuntu Touch Focal Fossa 20.04 LTS
 
+## OTA-3
+
+* Fixes for Volla Phone X23
+   * Fix for graphics related memory leak, should improve stability
+   * 3.5mm headphones now also work for media playback (on OTA-2 and previously only for call audio)
+
 ## OTA-2 (public beta)
 
 * Fix for playing videos in browser
