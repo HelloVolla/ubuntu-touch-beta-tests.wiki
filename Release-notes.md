@@ -2,6 +2,20 @@
 
 ## OTA-3
 
+* Fix some APNs by using LineageOS database instead of `mobile-broadband-provider-info`
+* Simpler System Settings for lockscreen security (specifically for managing fingerprint unlock)
+* Fix update channel switcher incorrect selections after choosing one
+* Added search within conversations of Messaging app
+* Morph browser improvements
+   * Added toggles for mobile/desktop mode and auto-load images
+   * QtWebEngine base upgraded to 5.15.15
+* Fixed copying between apps and Lomiri system shell elements (like Wi-Fi password prompt)
+* Bluetooth HFP devices should no longer show up as invalid SIM cards
+* Location service no longer crashes randomly and co-operates with Waydroid accessing GPS hardware
+* Waydroid no longer cuts off bottom navigation bar by default
+* Lomiri shell and system compositor processes no longer will be killed in out-of-memory situations
+* Gallery app now quits immediately upon closing instead of hanging for 90 seconds each time preventing its further use
+* `Other vibrations` can now be disabled again (worked previously on 16.04)
 * Fixes for Volla Phone X23
    * Fix for graphics related memory leak, should improve stability
    * 3.5mm headphones now also work for media playback (on OTA-2 and previously only for call audio)
