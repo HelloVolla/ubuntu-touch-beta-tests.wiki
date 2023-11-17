@@ -12,7 +12,7 @@
 * Fixed copying between apps and Lomiri system shell elements (like Wi-Fi password prompt)
 * Bluetooth HFP devices should no longer show up as invalid SIM cards
 * Location service no longer crashes randomly and co-operates with Waydroid accessing GPS hardware
-* Waydroid no longer cuts off bottom navigation bar by default
+* Waydroid bottom navigation bar no longer cut off by default
 * Lomiri shell and system compositor processes no longer will be killed in out-of-memory situations
 * Gallery app now quits immediately upon closing instead of hanging for 90 seconds each time preventing its further use
 * `Other vibrations` can now be disabled again (worked previously on 16.04)
