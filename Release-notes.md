@@ -1,5 +1,17 @@
 # Ubuntu Touch Focal Fossa 20.04 LTS
 
+## OTA-4
+
+* Preparation of firmware update for Volla Phone X23
+* You can now hide notifications' content while locked 
+* Dark and light mode zheme switching is now built
+* Each contact get its own ringtone
+* For developers: connecting your phone to new a computer now asks for confirmation
+* Improvements of system apps
+* Several bug fixes
+
+See also the release notes of [UBports](https://ubports.com/en/blog/ubports-news-1/post/ubuntu-touch-ota-4-focal-3912)
+
 ## OTA-3
 
 * Fix some APNs by using LineageOS database instead of `mobile-broadband-provider-info`
