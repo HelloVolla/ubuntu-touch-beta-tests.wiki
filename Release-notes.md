@@ -1,5 +1,26 @@
 # Ubuntu Touch Focal Fossa 20.04 LTS
 
+## OTA-10
+
+- Merge Aethercast fixes upstream and remove device overlay
+- Add resolution above FullHD in Aethercast and libwds
+- Improve compression ratio and add way to specify it
+
+### Volla Tablet
+
+- Fix mouse cursor orientation in landscape mode
+- Fix undercharging issues
+- Split build for focal and 24.04-1.x
+
+### Volla Quintus
+
+- Fix MTP broken after kernel rebase
+- Fix missing camera driver for new batch
+
+### Volla X23
+
+- Fix fingerprint unlocking
+
 ## OTA-4
 
 * Preparation of firmware update for Volla Phone X23
