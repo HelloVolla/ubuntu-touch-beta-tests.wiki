@@ -11,11 +11,15 @@
 - Fix mouse cursor orientation in landscape mode
 - Fix undercharging issues
 - Split build for focal and 24.04-1.x
+- Displayed signal strength should be more accurate
 
 ### Volla Quintus
 
+- Video recording in 1440p now possible
+- Should no longer sometimes need more than a minute before booting
 - Fix MTP broken after kernel rebase
 - Fix missing camera driver for new batch
+
 
 ### Volla X23
 
