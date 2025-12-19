@@ -1,4 +1,4 @@
-# Ubuntu Touch Focal Fossa 20.04 LTS
+# Ubuntu Touch Focal 20.04 LTS
 
 ## OTA-10
 
