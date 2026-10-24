@@ -1,3 +1,14 @@
+# Ubuntu Touch Noble 24.04 LTS
+
+## Version 2.1
+
+* Introduction of on screen fingerprint support for Volla Phone Quintus, Volla Phone Plinus and Volla Phone Plinius Plus.
+* Introduction of VoLTE support for Volla Phone X.
+* Improving the reliability of the connection between the Volla tablet and the physical Volla keyboard.
+* Fix wake up in charging mode on Volla Phone Plinius.
+* Fix volume control during phone calls on Volla Phone 22.
+* See also the [general release notes of UBports for Ubuntu Touch](https://ubports.com/blog/ubports-news-1/ubuntu-touch-24-04-2-1-and-24-04-1-5-release-4014).
+
 # Ubuntu Touch Focal 20.04 LTS
 
 ## OTA-10
